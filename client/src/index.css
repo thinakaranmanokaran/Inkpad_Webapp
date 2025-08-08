@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "generalRegular";
+  src: url("assets/fonts/general/GeneralSans-Regular.otf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "generalMedium";
+  src: url("assets/fonts/general/GeneralSans-Medium.otf");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "generalSemiBold";
+  src: url("assets/fonts/general/GeneralSans-Semibold.otf");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "generalBold";
+  src: url("assets/fonts/general/GeneralSans-Bold.otf");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "jakartaRegular";
+  src: url("assets/fonts/jagarta/PlusJakartaSans-Regular.otf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "jakartaMedium";
+  src: url("assets/fonts/jagarta/PlusJakartaSans-Medium.otf");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "jakartaSemiBold";
+  src: url("assets/fonts/jagarta/PlusJakartaSans-SemiBold.otf");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "jakartaBold";
+  src: url("assets/fonts/jagarta/PlusJakartaSans-Bold.otf");
+  font-weight: 700;
+}
+
+@theme {
+  --font-generalRegular: generalRegular, sans-serif;
+  --font-generalMedium: generalMedium, sans-serif;
+  --font-generalSemiBold: generalSemiBold, sans-serif;
+  --font-generalBold: generalBold, sans-serif;
+
+  --font-jakartaRegular: jakartaRegular, sans-serif;
+  --font-jakartaMedium: jakartaMedium, sans-serif;
+  --font-jakartaSemiBold: jakartaSemiBold, sans-serif;
+  --font-jakartaBold: jakartaBold, sans-serif;
+
+  --color-light: #FAF9EE;
+  --color-dark: #1A1A1D;
+
+  --border-1: 1px solid var(--color-dark);
+}
